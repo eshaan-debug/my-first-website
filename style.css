@@ -1,0 +1,97 @@
+/* This styles the whole background of your screen */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+/* This styles the card container */
+.card {
+    background-color: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    max-width: 350px;
+    transition: background 0.3s, color 0.3s;
+}
+
+/* Styles the profile image to be a circle */
+.profile-img {
+    border-radius: 50%;
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+}
+
+h1 {
+    color: #333;
+    margin: 15px 0 5px 0;
+}
+
+.title {
+    color: #007bff;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+/* Styles the button */
+button {
+    background-color: #333;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+button:hover {
+    background-color: #555;
+}
+
+/* A special style for Dark Mode that JS will trigger later */
+.dark-mode {
+    background-color: #222 !important;
+    color: white !important;
+}
+.dark-mode h1 {
+    color: white;
+}
+
+/* We will use JavaScript to apply one of these classes to the card */
+.male-theme {
+    border: 4px solid #007bff; /* Blue */
+    box-shadow: 0 8px 20px rgba(0, 123, 255, 0.2); /* Soft blue glow */
+}
+
+.female-theme {
+    border: 4px solid #e83e8c; /* Pink */
+    box-shadow: 0 8px 20px rgba(232, 62, 140, 0.2); /* Soft pink glow */
+}
+
+/* Styling our navigation menu */
+.navbar {
+    position: absolute;
+    top: 20px;
+    background-color: white;
+    padding: 15px 30px;
+    border-radius: 30px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+    margin: 0 15px;
+    transition: color 0.3s;
+}
+
+.navbar a:hover {
+    color: #007bff;
+}
